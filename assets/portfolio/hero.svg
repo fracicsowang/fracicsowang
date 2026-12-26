@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 278" role="img" aria-labelledby="title desc">
+<title id="title">Chunjun Wang — engineer, investor, product builder and author</title><desc id="desc">A navy and teal portfolio banner with abstract engineering circuitry, optical rings and connection nodes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1424"/><stop offset=".6" stop-color="#15283a"/><stop offset="1" stop-color="#163d42"/></linearGradient><radialGradient id="glow"><stop stop-color="#54e4c4" stop-opacity=".23"/><stop offset="1" stop-color="#54e4c4" stop-opacity="0"/></radialGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#91bdc8" stroke-opacity=".09" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="278" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="998" height="276" rx="15" fill="none" stroke="#568c91" stroke-opacity=".48"/>
+<rect x="615" y="12" width="367" height="254" fill="url(#grid)"/><circle cx="818" cy="141" r="164" fill="url(#glow)"/>
+<g stroke="#9ce8d8" fill="none"><circle cx="818" cy="140" r="96" opacity=".19"/><circle cx="818" cy="140" r="72" opacity=".44"/><circle cx="818" cy="140" r="46" opacity=".72"/><circle cx="818" cy="140" r="16" stroke-width="2"/><path d="M688 111h73l21 29h72l25-36h66M677 200h78l26-60M855 140l25 44h55M818 45V91m0 98v45" opacity=".6" stroke-width="1.4"/><path d="M698 50l62 35m171-25-59 33M710 238l50-41m153 29-46-35" opacity=".36" stroke-dasharray="6 6"/></g>
+<g fill="#57d9bd"><circle cx="688" cy="111" r="4"/><circle cx="677" cy="200" r="4"/><circle cx="945" cy="104" r="4"/><circle cx="935" cy="184" r="4"/><circle cx="818" cy="45" r="4"/><circle cx="818" cy="234" r="4"/></g>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"><text x="45" y="44" font-size="13" font-weight="650" fill="#78e2cc" letter-spacing="2.8">PORTFOLIO  /  PRINCETON, NJ</text>
+<text x="45" y="109" fill="#f4f8fb" font-size="50" font-weight="750" letter-spacing="-1.9">Chunjun Wang</text>
+<text x="48" y="150" fill="#afd3dc" font-size="25" font-weight="450">Francisco Wang</text>
+<path d="M48 170H570" stroke="#6c9ca6" stroke-opacity=".5"/>
+<text x="48" y="204" font-size="22" font-weight="620" fill="#e9f5f3">Engineer. Investor. Builder. Author.</text>
+<text x="48" y="238" font-size="14" fill="#a8c5cd">PHYSICAL AI  ·  SOFTWARE  ·  HARDWARE  ·  CAPITAL</text>
+<text x="946" y="252" font-size="10" fill="#9abecc" text-anchor="end" letter-spacing="1.4">BUILD / TEST / LEARN</text></g></svg>
