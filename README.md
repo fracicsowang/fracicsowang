@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/hero.svg" width="100%" alt="Chunjun (Francisco) Wang: Engineer, Investor, Builder, Author"></p>
 
-<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#what-i-build">All projects</a> · <a href="#professional-experience">Experience</a> · <a href="#from-code-to-deployed-systems">Technical skills</a> · <a href="#books-research--open-technical-resources">Books &amp; research</a></p>
+<p align="center"><a href="#my-story--keep-the-bricks">My story</a> · <a href="#featured-projects">Featured projects</a> · <a href="#what-i-build">All projects</a> · <a href="#professional-experience">Experience</a> · <a href="#from-code-to-deployed-systems">Technical skills</a> · <a href="#books-research--open-technical-resources">Books &amp; research</a></p>
 
 ## About me
 
@@ -16,6 +16,21 @@ I started as an embedded systems and railway signaling engineer. Today, I still 
 `C`  `Python`  `TypeScript`  `MATLAB / Simulink`  `PyTorch`  `Computer vision`  `MCP`
 
 ---
+
+## My story — Keep the Bricks
+
+An 82-second animated introduction to my journey from engineering to investing and building products.
+
+**English · 1:22**
+
+https://github.com/user-attachments/assets/17a70754-527e-4d99-a561-205b9d44222c
+
+<details>
+<summary>中文版 · Watch in Chinese (1:22)</summary>
+
+https://github.com/user-attachments/assets/ae280628-7a5f-4b58-937b-05d5c2fef5cc
+
+</details>
 
 ## Featured projects
 
