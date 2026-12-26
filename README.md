@@ -1,4 +1,8 @@
-# Chunjun (Francisco) Wang
+<p align="center"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/hero.svg" width="100%" alt="Chunjun (Francisco) Wang: Engineer, Investor, Builder, Author"></p>
+
+<p align="center"><a href="#featured-projects">Featured projects</a> · <a href="#what-i-build">All projects</a> · <a href="#professional-experience">Experience</a> · <a href="#from-code-to-deployed-systems">Technical skills</a> · <a href="#books-research--open-technical-resources">Books &amp; research</a></p>
+
+## About me
 
 **Engineer · Investor · Product Builder · Author**  
 Princeton, New Jersey, USA | University of Chicago Booth MBA | Fellow of the IRSE
@@ -9,7 +13,32 @@ I started as an embedded systems and railway signaling engineer. Today, I still 
 
 [LinkedIn](https://www.linkedin.com/in/chunjun-wang/) · [Email](mailto:franciscowang2008@gmail.com) · [Author profile](https://cbtcbook.com/about.html)
 
+`C`  `Python`  `TypeScript`  `MATLAB / Simulink`  `PyTorch`  `Computer vision`  `MCP`
+
 ---
+
+## Featured projects
+
+Eight highlights from my work across connected hardware, AI, consumer software and investment research. Select a card to visit the live project.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://luyaxyz.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/luya.svg" width="430" alt="Luya X"></a></td>
+    <td width="50%" align="center"><a href="https://princetonoptical.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/optics.svg" width="430" alt="Princeton Optical"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://cbtcbook.com/mcp/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/cbtc.svg" width="430" alt="CBTC Engineering Tools"></a></td>
+    <td width="50%" align="center"><a href="https://stockjury.app/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/stock.svg" width="430" alt="StockJury"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://echonative.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/echo.svg" width="430" alt="EchoNative"></a></td>
+    <td width="50%" align="center"><a href="https://faxsprout.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/fax.svg" width="430" alt="FaxSprout"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://hardtechwire.com/en/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/hardtech.svg" width="430" alt="HardTech Wire"></a></td>
+    <td width="50%" align="center"><a href="https://jamlings.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/jam.svg" width="430" alt="Jamlings"></a></td>
+  </tr>
+</table>
 
 ## What I build
 
