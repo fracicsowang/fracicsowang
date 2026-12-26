@@ -31,11 +31,11 @@ Eight highlights from my work across connected hardware, AI, consumer software a
     <td width="50%" align="center"><a href="https://stockjury.app/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/stock.svg" width="430" alt="StockJury"></a></td>
   </tr>
   <tr>
+    <td width="50%" align="center"><a href="https://hardtechwire.com/en/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/hardtech.svg" width="430" alt="HardTech Wire"></a></td>
     <td width="50%" align="center"><a href="https://echonative.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/echo.svg" width="430" alt="EchoNative"></a></td>
-    <td width="50%" align="center"><a href="https://faxsprout.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/fax.svg" width="430" alt="FaxSprout"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://hardtechwire.com/en/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/hardtech.svg" width="430" alt="HardTech Wire"></a></td>
+    <td width="50%" align="center"><a href="https://faxsprout.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/fax.svg" width="430" alt="FaxSprout"></a></td>
     <td width="50%" align="center"><a href="https://jamlings.com/"><img src="https://raw.githubusercontent.com/fracicsowang/fracicsowang/main/assets/portfolio/jam.svg" width="430" alt="Jamlings"></a></td>
   </tr>
 </table>
