@@ -18,7 +18,7 @@ I started as an embedded systems and railway signaling engineer. Today, I still 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
 | **Luya X** | A connected countertop microgreens growing system combining automated environmental controls, plant imaging and growing-recipe research. Pre-launch product. | [luyaxyz.com](https://luyaxyz.com/) |
-| **Princeton Optical** | Camera modules and optical engineering for robotics and embedded vision; interactive optical and sensor-selection tools. | [Website](https://princetonoptical.com/) · [Tools](https://princetonoptical.com/mcp) · [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b20725de7388191bb32cb655008522a) |
+| **Princeton Optical** | Camera modules and optical engineering for robotics and embedded vision; interactive optical and sensor-selection tools. | [Website](https://princetonoptical.com/) · [Tools](https://princetonoptical.com/mcp) · [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b20725de7388191bb32cb655008522a) · [ROS 2 field kit](https://github.com/fracicsowang/ros2-camera-bench) |
 | **CBTC Book & Engineering Tools** | Two technical reference volumes, railway simulation and capacity calculators, and an MCP service for exploring railway projects and published procurement data. | [Books](https://cbtcbook.com/) · [Tools](https://cbtcbook.com/mcp/) · [GitHub](https://github.com/fracicsowang/cbtc-engineering-mcp) · [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b20780f7d148191bb00283e0f7c746b) |
 | **Sift (DrinkSift)** | A washable, serviceable filter-bottle design with a replaceable cartridge. Product concept in development; filtration performance has not yet been independently validated. | [drinksift.com](https://drinksift.com/) |
 | **Welyna** | A hands-free warm-air body-drying concept intended to support independent daily living. Early-stage product; electrical-safety validation pending. | [welyna.com](https://welyna.com/) |
@@ -29,7 +29,7 @@ I started as an embedded systems and railway signaling engineer. Today, I still 
 | :--- | :--- | :--- |
 | **StockJury (LegendAI)** | Multi-agent stock research: nine AI perspectives evaluate company fundamentals using different investment approaches. Includes paper-trading experimentation; educational research, not investment advice. | [stockjury.app](https://stockjury.app/) · [Architecture showcase](https://github.com/fracicsowang/LegendAI.app-showcase) |
 | **HardTech Wire** | A bilingual publication and research workflow tracking U.S. hard-tech funding, companies, technologies and primary-source evidence. | [English](https://hardtechwire.com/en/) · [中文](https://hardtechwire.com/zh/) |
-| **AI Debate Arena** | An experiment in multi-model AI interaction, comparing how OpenAI and Gemini reason through a topic. | [GitHub](https://github.com/fracicsowang/openaivsgimini) |
+| **AI Debate Arena** | An experiment in multi-model AI interaction, comparing how OpenAI and Gemini reason through a topic. | [Live demo](https://openaivsgimini.lovable.app/) · [GitHub](https://github.com/fracicsowang/openaivsgimini) |
 
 ### Consumer applications & creative software
 
@@ -41,7 +41,7 @@ I started as an embedded systems and railway signaling engineer. Today, I still 
 | **Jamlings** | An interactive music-making experience where spatial movement and playful characters shape a musical arrangement. | [jamlings.com](https://jamlings.com/) |
 | **MusiWave** | Browser-based music composition experiments combining spatial interaction, musical controls and editable arrangements. | [Online demo](https://fracicsowang.github.io/MusiWave/) |
 | **IdeaVault** | A lightweight workspace for capturing, developing and organizing new product ideas. | [Online demo](https://fracicsowang.github.io/ideavault/) · [GitHub](https://github.com/fracicsowang/ideavault) |
-| **History Globe** | An interactive 3D globe and timeline for exploring human civilizations and historical events. | [GitHub](https://github.com/fracicsowang/history-globe) |
+| **History Globe** | An interactive 3D globe and timeline for exploring human civilizations and historical events. | [Live demo](https://fracicsowang.github.io/history-globe/) · [GitHub](https://github.com/fracicsowang/history-globe) |
 
 ---
 
